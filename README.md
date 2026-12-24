@@ -300,6 +300,7 @@
 | [0029-divide-two-integers](https://github.com/Ananya2306/Leetcode/tree/master/0029-divide-two-integers) |
 | [0189-rotate-array](https://github.com/Ananya2306/Leetcode/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/Ananya2306/Leetcode/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/Ananya2306/Leetcode/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/Ananya2306/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ananya2306/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ananya2306/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -628,4 +629,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Ananya2306/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ananya2306/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
